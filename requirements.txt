@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+psycopg2-binary
+python-dotenv
+openai
+scikit-learn
+xgboost
+pandas
+numpy
+requests
+joblib
+aiohttp
+pydantic

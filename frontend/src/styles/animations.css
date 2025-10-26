@@ -1,0 +1,104 @@
+/* Анимации для всех стеклянных элементов */
+@keyframes glassShimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-2px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.8;
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    box-shadow: 0 0 5px rgba(0, 212, 255, 0.2);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
+  }
+}
+
+@keyframes messageSlide {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes typingPulse {
+  0%, 100% {
+    opacity: 0.4;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Применение анимаций */
+.glass-container:hover,
+.glass-table:hover,
+.glass-sidebar:hover {
+  animation: glassShimmer 2s ease-in-out infinite;
+}
+
+/* Мини-анимации для элементов */
+.glass-container {
+  animation: float 6s ease-in-out infinite;
+}
+
+.glass-table tr {
+  animation: pulse 4s ease-in-out infinite;
+}
+
+.glass-button {
+  animation: glow 3s ease-in-out infinite;
+}
+
+/* Анимации для сообщений */
+.ai-message {
+  animation: messageSlide 0.3s ease-out;
+}
+
+.ai-typing {
+  animation: typingPulse 1.5s ease-in-out infinite;
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.5s ease-out forwards;
+}
+
+.fade-in {
+  animation: fadeIn 0.5s ease-out forwards;
+}
